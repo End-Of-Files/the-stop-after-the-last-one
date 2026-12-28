@@ -1,11 +1,11 @@
 from pathlib import Path
 
-TEXT = "\n".join([
-    "\"The Stop After the Last One\", show no. 137, written for my person. 1 episode, one a day.",
-    "1 ENGINE. At 2:17 a.m. Pim sees one name left on the manifest that belongs to no route: the stop after the last one. He announces it anyway. An old woman boards with a jar of rain from a town that flooded years ago. She asks to be let out after the final stop. As Pim pulls past the depot he sees every bus parked with its lights on, and his name painted on the side of the newest bus. The rulebook says a dispatcher never drives. The woman unscrews the jar. Water starts to gather at the curbs.",
-    "Next? A: Drive one stop further and let the water erase the depot schedule. B: Stop the bus and pour the jar out at the depot gate. (not chosen yet)",
-    "The Viewer: Water is gathering at the curbs, and the rulebook is still on the dashboard. 68 points.",
-])
+TEXT = """\
+"The Stop After the Last One", show no. 137, written for my person. 2 episodes, one a day.
+1 ENGINE. Pim spots an unassigned stop at 2:17 a.m. An old woman boards with a… Chosen: Drive one stop further and let the water erase the depot schedule.
+2 EMBER. …Behind him the depot's schedule runs like wet chalk; by the third stop the board is blank. At the stop after the last, the road simply becomes a pier. The old woman opens her jar and pours one black drop into the water. The flood falls to the gutter. On the bus, Pim's name hardens into a brass plate. She wipes the rain from the oldest route card inside her sleeve. It has his face and the date 1954. 'I painted it every time the route reset,' she says, and holds out the jar. One drop is left. 'Your turn to wait, Pim.'
+Next? A: Drink the last drop and remember every Pim before him. B: Turn the bus around and leave her waiting on the pier. (not chosen yet)
+The Viewer: One black drop, and a card with his face dated 1954. 159 points."""
 
 output_dir = Path("/output")
 output_dir.mkdir(parents=True, exist_ok=True)
